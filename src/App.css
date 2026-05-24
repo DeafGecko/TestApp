@@ -1,0 +1,39 @@
+/* 1. DEFINE THE VARIABLES (Supports Light, Dark, High Contrast) */
+:root {
+  /* DARK MODE (Default) */
+  --bg: #0a0b0e; --panel: rgba(255,255,255,0.035); --panel-2: rgba(255,255,255,0.06);
+  --border: rgba(255,255,255,0.08); --border-2: rgba(255,255,255,0.16);
+  --text: #eef0f3; --muted: #8b919c; --faint: #565c66;
+  --blue: #2f6bff; --blue-br: #5b8dff; --blue-dim: rgba(47,107,255,0.16);
+  --known: #34d399;
+}
+
+:root.light-mode {
+  --bg: #f8f9fa; --panel: rgba(0,0,0,0.05); --panel-2: rgba(0,0,0,0.08);
+  --border: rgba(0,0,0,0.1); --border-2: rgba(0,0,0,0.2);
+  --text: #1a1b1e; --muted: #4a4e58; --faint: #8a8f98;
+  --blue: #1c51d6; --blue-br: #1745b8; --blue-dim: rgba(28,81,214,0.1);
+  --known: #065f46;
+}
+
+:root.high-contrast {
+  --bg: #000000; --panel: #000000; --panel-2: #000000;
+  --border: #ffffff; --border-2: #ffffff;
+  --text: #ffffff; --muted: #ffffff; --faint: #ffff00;
+  --blue: #ffff00; --blue-br: #ffff00; --blue-dim: #000000;
+  --known: #ffff00;
+}
+
+/* 2. BASE STYLES */
+.fl-root {
+  position: relative; min-height: 100vh; background: var(--bg); color: var(--text); 
+  font-family: 'Hanken Grotesk', sans-serif; overflow-x: hidden;
+}
+.fl-root * { box-sizing: border-box; }
+
+/* 3. LAYOUT & UI COMPONENTS (Copy the rest of your styles here) */
+/* Include all the .fl-shell, .fl-header, .fl-card, etc., styles from your previous App.jsx CSS block */
+
+/* EXAMPLE: Update existing classes to use variables */
+.fl-brand h1 span { color: var(--blue-br); }
+.fl-tabs { background: var(--panel); border: 1px solid var(--border); }
